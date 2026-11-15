@@ -1,0 +1,210 @@
+{
+  "stato": "PRELIMINARE — 4 coordinate geocodificate a livello di via/piazza da verificare",
+  "metodo": "Enumerazione completa delle 120 permutazioni (un veicolo), delle bipartizioni e permutazioni (due veicoli)",
+  "nota": "Matrici OSRM: lunghezza e tempo stimati degli itinerari automobilistici scelti dal servizio; non garanzia del tragitto piu corto in km",
+  "quantita_kg": {
+    "C1": 80,
+    "C2": 120,
+    "C3": 100,
+    "C4": 140,
+    "C5": 90
+  },
+  "totale_kg": 530,
+  "uno": {
+    "percorso": [
+      "D",
+      "C5",
+      "C2",
+      "C3",
+      "C4",
+      "C1",
+      "D"
+    ],
+    "distanza_km": 77.742,
+    "tempo_guida_min": 109.38,
+    "percorso_min_tempo": [
+      "D",
+      "C5",
+      "C2",
+      "C3",
+      "C4",
+      "C1",
+      "D"
+    ],
+    "tempo_minimo_min": 109.38,
+    "costo_euro": 163.58
+  },
+  "due": {
+    "percorsi": [
+      [
+        "D",
+        "C1",
+        "C3",
+        "C2",
+        "D"
+      ],
+      [
+        "D",
+        "C5",
+        "C4",
+        "D"
+      ]
+    ],
+    "carichi_kg": [
+      300,
+      230
+    ],
+    "distanza_complessiva_km": 102.214,
+    "tempo_guida_somma_min": 138.24,
+    "percorsi_min_tempo": [
+      [
+        "D",
+        "C2",
+        "C3",
+        "C1",
+        "D"
+      ],
+      [
+        "D",
+        "C4",
+        "C5",
+        "D"
+      ]
+    ],
+    "tempo_minimo_somma_min": 136.4,
+    "partizioni_ammissibili": 3,
+    "costo_euro": 173.18
+  },
+  "confronto": {
+    "piu_economico": "uno",
+    "risparmio_euro": 9.6,
+    "noleggio_grande_pareggio_euro_giorno": 94.6,
+    "sensibilita_noleggio_grande": [
+      {
+        "noleggio_grande_euro": 50,
+        "costo_un_veicolo_euro": 128.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 55,
+        "costo_un_veicolo_euro": 133.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 60,
+        "costo_un_veicolo_euro": 138.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 65,
+        "costo_un_veicolo_euro": 143.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 70,
+        "costo_un_veicolo_euro": 148.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 75,
+        "costo_un_veicolo_euro": 153.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 80,
+        "costo_un_veicolo_euro": 158.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 85,
+        "costo_un_veicolo_euro": 163.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 90,
+        "costo_un_veicolo_euro": 168.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "uno"
+      },
+      {
+        "noleggio_grande_euro": 95,
+        "costo_un_veicolo_euro": 173.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 100,
+        "costo_un_veicolo_euro": 178.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 105,
+        "costo_un_veicolo_euro": 183.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 110,
+        "costo_un_veicolo_euro": 188.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 115,
+        "costo_un_veicolo_euro": 193.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 120,
+        "costo_un_veicolo_euro": 198.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 125,
+        "costo_un_veicolo_euro": 203.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      },
+      {
+        "noleggio_grande_euro": 130,
+        "costo_un_veicolo_euro": 208.58,
+        "costo_due_veicoli_euro": 173.18,
+        "scenario_piu_economico": "due"
+      }
+    ]
+  },
+  "ipotesi_economiche": {
+    "quantita_kg": {
+      "C1": 80,
+      "C2": 120,
+      "C3": 100,
+      "C4": 140,
+      "C5": 90
+    },
+    "veicolo_grande": {
+      "capacita_kg": 600,
+      "noleggio_euro_giorno": 85,
+      "costo_euro_km": 0.45
+    },
+    "veicolo_piccolo": {
+      "capacita_kg": 300,
+      "noleggio_euro_giorno": 45,
+      "costo_euro_km": 0.28
+    },
+    "costo_autista_euro_ora": 15,
+    "minuti_carico_iniziale_per_veicolo": 15,
+    "minuti_scarico_per_cliente": 10,
+    "nota": "Tutti i valori operativi ed economici in questo file sono ipotesi didattiche, NON dati dell'azienda reale. I veicoli sono ipotizzati idonei al trasporto refrigerato; tariffe non verificate sul mercato."
+  }
+}

@@ -1,0 +1,4 @@
+D: coordinata basata su strada/piazza, non su civico esatto
+C2: coordinata basata su strada/piazza, non su civico esatto
+C3: coordinata basata su strada/piazza, non su civico esatto
+C4: coordinata basata su strada/piazza, non su civico esatto

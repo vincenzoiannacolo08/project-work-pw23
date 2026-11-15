@@ -1,0 +1,7 @@
+id;latitudine;longitudine;nome_risultato;qualita;fonte
+D;40.5979023;14.8767398;Via Lago di Caldonazzo, Pontecagnano Faiano, Salerno, Campania, 84098, Italia;via_verificare_su_mappa;Nominatim / OpenStreetMap
+C1;40.6222576;14.9461357;Municipio, 23, Via Daniele Manin, Bellizzi, Salerno, Campania, 84092, Italia;numero_civico_trovato;Nominatim / OpenStreetMap
+C2;40.6756074;14.9307497;Via Roma, Santa Tecla, Montecorvino Pugliano, Salerno, Campania, 84090, Italia;via_verificare_su_mappa;Nominatim / OpenStreetMap
+C3;40.7174042;14.9436258;Via Vignadonica, San Giorgio, Giffoni Valle Piana, Salerno, Campania, 84095, Italia;via_verificare_su_mappa;Nominatim / OpenStreetMap
+C4;40.6078681;14.9825020;Piazza Aldo Moro, Battipaglia, Salerno, Campania, 84091, Italia;via_verificare_su_mappa;Nominatim / OpenStreetMap
+C5;40.6768407;14.7629008;1, Via Roma, Salerno, Campania, 84121, Italia;numero_civico_trovato;Nominatim / OpenStreetMap

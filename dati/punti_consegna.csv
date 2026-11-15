@@ -1,0 +1,7 @@
+id;tipo;comune;localita;indirizzo;provincia;paese;ruolo;fonte_indirizzo
+D;deposito;Pontecagnano Faiano;Pontecagnano Faiano;Via Lago di Caldonazzo 13;SA;Italia;sede aziendale usata come deposito ipotetico;https://www.aziendeagricolededivitiis.com/
+C1;cliente_simulato;Bellizzi;Bellizzi;Via Daniele Manin 23;SA;Italia;punto geografico di consegna ipotetico;https://comune.bellizzi.sa.it/unita-organizzativa/ufficio-urp-e-protocollo
+C2;cliente_simulato;Montecorvino Pugliano;Santa Tecla;Via Roma 1;SA;Italia;punto geografico di consegna ipotetico;https://www.comune.montecorvinopugliano.sa.it/it/vivere/754343
+C3;cliente_simulato;Giffoni Valle Piana;Giffoni Valle Piana;Via Vignadonica 19;SA;Italia;punto geografico di consegna ipotetico;https://www.comune.giffonivallepiana.sa.it/index.php/it/vivere/municipio
+C4;cliente_simulato;Battipaglia;Battipaglia;Piazza Aldo Moro;SA;Italia;punto geografico di consegna ipotetico;https://www.comune.battipaglia.sa.it/
+C5;cliente_simulato;Salerno;Salerno;Via Roma 1;SA;Italia;punto geografico di consegna ipotetico;https://comune.salerno.it/amministrazione/ufficio/nucleo-palazzo-di-citta

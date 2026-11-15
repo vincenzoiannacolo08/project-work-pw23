@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PW 23 Pegaso: pianificazione di percorsi di consegna agroalimentare e confronto economico fra uno e due veicoli.">
+  <title>PW23 · Analisi dei percorsi agroalimentari</title>
+  <link rel="stylesheet" href="style.css">
+  <script id="dati-pw23" type="application/json">{"risultato":{"stato":"PRELIMINARE — 4 coordinate geocodificate a livello di via/piazza da verificare","metodo":"Enumerazione completa delle 120 permutazioni (un veicolo), delle bipartizioni e permutazioni (due veicoli)","nota":"Matrici OSRM: lunghezza e tempo stimati degli itinerari automobilistici scelti dal servizio; non garanzia del tragitto piu corto in km","quantita_kg":{"C1":80,"C2":120,"C3":100,"C4":140,"C5":90},"totale_kg":530,"uno":{"percorso":["D","C5","C2","C3","C4","C1","D"],"distanza_km":77.742,"tempo_guida_min":109.38,"percorso_min_tempo":["D","C5","C2","C3","C4","C1","D"],"tempo_minimo_min":109.38,"costo_euro":163.58},"due":{"percorsi":[["D","C1","C3","C2","D"],["D","C5","C4","D"]],"carichi_kg":[300,230],"distanza_complessiva_km":102.214,"tempo_guida_somma_min":138.24,"percorsi_min_tempo":[["D","C2","C3","C1","D"],["D","C4","C5","D"]],"tempo_minimo_somma_min":136.4,"partizioni_ammissibili":3,"costo_euro":173.18},"confronto":{"piu_economico":"uno","risparmio_euro":9.6,"noleggio_grande_pareggio_euro_giorno":94.6,"sensibilita_noleggio_grande":[{"noleggio_grande_euro":50,"costo_un_veicolo_euro":128.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":55,"costo_un_veicolo_euro":133.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":60,"costo_un_veicolo_euro":138.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":65,"costo_un_veicolo_euro":143.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":70,"costo_un_veicolo_euro":148.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":75,"costo_un_veicolo_euro":153.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":80,"costo_un_veicolo_euro":158.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":85,"costo_un_veicolo_euro":163.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":90,"costo_un_veicolo_euro":168.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"uno"},{"noleggio_grande_euro":95,"costo_un_veicolo_euro":173.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":100,"costo_un_veicolo_euro":178.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":105,"costo_un_veicolo_euro":183.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":110,"costo_un_veicolo_euro":188.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":115,"costo_un_veicolo_euro":193.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":120,"costo_un_veicolo_euro":198.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":125,"costo_un_veicolo_euro":203.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"},{"noleggio_grande_euro":130,"costo_un_veicolo_euro":208.58,"costo_due_veicoli_euro":173.18,"scenario_piu_economico":"due"}]},"ipotesi_economiche":{"quantita_kg":{"C1":80,"C2":120,"C3":100,"C4":140,"C5":90},"veicolo_grande":{"capacita_kg":600,"noleggio_euro_giorno":85,"costo_euro_km":0.45},"veicolo_piccolo":{"capacita_kg":300,"noleggio_euro_giorno":45,"costo_euro_km":0.28},"costo_autista_euro_ora":15,"minuti_carico_iniziale_per_veicolo":15,"minuti_scarico_per_cliente":10,"nota":"Tutti i valori operativi ed economici in questo file sono ipotesi didattiche, NON dati dell'azienda reale. I veicoli sono ipotizzati idonei al trasporto refrigerato; tariffe non verificate sul mercato."}},"punti":[{"id":"D","latitudine":"40.5979023","longitudine":"14.8767398","nome_risultato":"Via Lago di Caldonazzo, Pontecagnano Faiano, Salerno, Campania, 84098, Italia","qualita":"via_verificare_su_mappa","fonte":"Nominatim / OpenStreetMap","nome":"Deposito"},{"id":"C1","latitudine":"40.6222576","longitudine":"14.9461357","nome_risultato":"Municipio, 23, Via Daniele Manin, Bellizzi, Salerno, Campania, 84092, Italia","qualita":"numero_civico_trovato","fonte":"Nominatim / OpenStreetMap","nome":"Bellizzi"},{"id":"C2","latitudine":"40.6756074","longitudine":"14.9307497","nome_risultato":"Via Roma, Santa Tecla, Montecorvino Pugliano, Salerno, Campania, 84090, Italia","qualita":"via_verificare_su_mappa","fonte":"Nominatim / OpenStreetMap","nome":"Montecorvino Pugliano"},{"id":"C3","latitudine":"40.7174042","longitudine":"14.9436258","nome_risultato":"Via Vignadonica, San Giorgio, Giffoni Valle Piana, Salerno, Campania, 84095, Italia","qualita":"via_verificare_su_mappa","fonte":"Nominatim / OpenStreetMap","nome":"Giffoni Valle Piana"},{"id":"C4","latitudine":"40.6078681","longitudine":"14.9825020","nome_risultato":"Piazza Aldo Moro, Battipaglia, Salerno, Campania, 84091, Italia","qualita":"via_verificare_su_mappa","fonte":"Nominatim / OpenStreetMap","nome":"Battipaglia"},{"id":"C5","latitudine":"40.6768407","longitudine":"14.7629008","nome_risultato":"1, Via Roma, Salerno, Campania, 84121, Italia","qualita":"numero_civico_trovato","fonte":"Nominatim / OpenStreetMap","nome":"Salerno"}],"nomi":{"D":"Deposito","C1":"Bellizzi","C2":"Montecorvino Pugliano","C3":"Giffoni Valle Piana","C4":"Battipaglia","C5":"Salerno"},"distanze":[{"da_a":"D","D":"0.000","C1":"8.559","C2":"14.182","C3":"18.939","C4":"13.454","C5":"16.766"},{"da_a":"C1","D":"9.197","C1":"0.000","C2":"12.474","C3":"14.829","C4":"5.744","C5":"24.235"},{"da_a":"C2","D":"14.306","C1":"12.551","C2":"0.000","C3":"7.808","C4":"15.574","C5":"24.166"},{"da_a":"C3","D":"21.453","C1":"15.427","C2":"7.996","C3":"0.000","C4":"16.537","C5":"25.336"},{"da_a":"C4","D":"12.645","C1":"3.939","C2":"15.116","C3":"15.663","C4":"0.000","C5":"26.890"},{"da_a":"C5","D":"17.163","C1":"22.838","C2":"23.495","C3":"27.923","C4":"27.113","C5":"0.000"}],"tempi":[{"da_a":"D","D":"0.00","C1":"13.10","C2":"22.20","C3":"30.92","C4":"19.85","C5":"23.80"},{"da_a":"C1","D":"13.47","C1":"0.00","C2":"17.31","C3":"19.99","C4":"8.95","C5":"21.48"},{"da_a":"C2","D":"22.76","C1":"17.95","C2":"0.00","C3":"13.71","C4":"21.54","C5":"28.30"},{"da_a":"C3","D":"31.27","C1":"20.52","C2":"14.54","C3":"0.00","C4":"23.10","C5":"34.91"},{"da_a":"C4","D":"17.87","C1":"5.90","C2":"20.91","C3":"21.78","C4":"0.00","C5":"22.60"},{"da_a":"C5","D":"24.05","C1":"22.60","C2":"29.40","C3":"36.31","C4":"26.18","C5":"0.00"}]}</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner"><div class="brand"><span class="brand-mark">PW<span>23</span></span> <span>Project Work · Informatica L-31</span></div><a href="#metodo" class="toplink">Metodo e limiti</a></div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">Università Pegaso · Caso di studio didattico</p>
+      <h1>Pianificazione delle consegne <span>agroalimentari</span></h1>
+      <p class="lede">Confronto tra un veicolo di grande capacità e due veicoli più piccoli mediante enumerazione completa dei percorsi e analisi dei costi.</p>
+      <div class="notice" role="note"><strong>Analisi preliminare.</strong> I clienti, le consegne e i prezzi sono simulati; quattro punti geografici richiedono ancora una verifica della posizione esatta.</div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="panoramica">
+      <div class="section-title"><p class="eyebrow">01 / Panoramica</p><h2 id="panoramica">Risultati dei due scenari</h2><p>Ogni mezzo parte dal deposito e vi ritorna dopo le consegne.</p></div>
+      <div class="kpis" id="kpi"><div class="kpi"><span>Caricamento risultati…</span></div></div>
+      <div class="comparison" id="confronto"></div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="contesto">
+      <div class="section-title"><p class="eyebrow">02 / Contesto</p><h2 id="contesto">L'impresa e le consegne ipotizzate</h2></div>
+      <div class="two-col">
+        <article class="panel"><h3>Aziende Agricole De Divitiis</h3><p>L'impresa agroalimentare reale selezionata è situata a Pontecagnano Faiano (SA). Produce ortaggi a foglia come rucola, spinacino e lattughino. La simulazione immagina una giornata di consegne di prodotti freschi a cinque clienti.</p><p class="small">Sede dichiarata: Via Lago Caldonazzo 13. Questo indirizzo è usato come deposito <em>ipotetico</em>, non come prova di un deposito operativo reale.</p><p class="small">Fonte: <a href="https://www.aziendeagricolededivitiis.com/" target="_blank" rel="noopener noreferrer">sito ufficiale aziendale</a>.</p></article>
+        <article class="panel"><h3>Ipotesi operative</h3><div id="ipotesi" class="definition-list"></div><p class="footnote">Valori scelti per l'esercitazione, non dichiarazioni su costi, clienti o veicoli dell'azienda reale.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="percorsi">
+      <div class="section-title"><p class="eyebrow">03 / Percorsi</p><h2 id="percorsi">Grafi delle soluzioni ottime per distanza</h2><p>Gli archi collegano in ordine i punti di visita. <strong>Il disegno è schematico e non riproduce la geometria delle strade.</strong></p></div>
+      <div class="route-grid">
+        <article class="panel"><div class="route-head"><h3>Scenario A · Un veicolo</h3><span class="chip">Capacità 600 kg</span></div><div id="grafo-uno" class="route-image"></div><p id="itinerario-uno" class="route-text"></p></article>
+        <article class="panel"><div class="route-head"><h3>Scenario B · Due veicoli</h3><span class="chip">300 kg ciascuno</span></div><div id="grafo-due" class="route-image"></div><div id="itinerario-due" class="route-text"></div></article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="economia">
+      <div class="section-title"><p class="eyebrow">04 / Analisi economica</p><h2 id="economia">Quando conviene un veicolo o due?</h2><p>Variamo il solo prezzo giornaliero del noleggio del veicolo grande, mantenendo invariati gli altri parametri.</p></div>
+      <div class="panel slider-panel">
+        <div class="range-head"><label for="noleggio">Noleggio giornaliero veicolo grande</label><output id="valore-noleggio" for="noleggio">85 €</output></div>
+        <input type="range" id="noleggio" min="50" max="130" step="1" value="85">
+        <div class="range-labels"><span>50 €</span><span>130 €</span></div>
+        <div id="risultato-sensibilita" class="sensitivity-result" aria-live="polite"></div>
+        <div id="grafico-costi" class="plot" role="img" aria-label="Grafico di confronto dei costi al variare del noleggio"></div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="matrici">
+      <div class="section-title"><p class="eyebrow">05 / Dati</p><h2 id="matrici">Matrice stradale e punti geografici</h2><p>Le distanze sono direzionali: il percorso A→B può essere diverso da B→A.</p></div>
+      <div class="panel table-panel"><h3>Distanze tra i punti (km)</h3><div id="matrice-km" class="table-scroll"></div></div>
+      <div class="panel table-panel"><h3>Tempi automobilistici stimati (minuti)</h3><div id="matrice-tempi" class="table-scroll"></div></div>
+      <div class="panel table-panel"><h3>Punti geografici utilizzati</h3><div id="tabella-punti" class="table-scroll"></div></div>
+    </section>
+
+    <section class="wrap section" id="metodo" aria-labelledby="metodo-titolo">
+      <div class="section-title"><p class="eyebrow">06 / Trasparenza metodologica</p><h2 id="metodo-titolo">Metodo, fonti e limiti</h2></div>
+      <div class="two-col">
+        <article class="panel"><h3>Metodo di calcolo</h3><p>Il programma Python enumera tutte le 5! = 120 permutazioni dei clienti per il veicolo unico. Con due veicoli enumera le partizioni ammissibili, evitando di duplicare lo scambio tra veicoli identici, e considera le permutazioni dei rispettivi giri. I risultati mostrati minimizzano la somma delle distanze della matrice OSRM.</p><p>Il confronto economico considera noleggio, chilometri, lavoro degli autisti, carico e scarico. Il tempo dei due mezzi è la <strong>somma delle durate di guida</strong>, non il tempo di completamento parallelo.</p></article>
+        <article class="panel"><h3>Limiti e verifiche necessarie</h3><p>Le distanze sono ottenute dai percorsi automobilistici del motore OSRM con punti geocodificati tramite OpenStreetMap/Nominatim. OSRM può scegliere il percorso stimato più rapido anziché quello più breve in km.</p><p>Le coordinate di D, C2, C3 e C4 sono state individuate a livello di strada o piazza: occorre confermare il punto di accesso prima di considerare definitive le distanze. Le tariffe e quantità sono ipotesi illustrative da motivare nella relazione.</p><p class="small">La procedura è riproducibile tramite gli script Python e i CSV archiviati nella repository del Project Work.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><strong>PW 23</strong> · Simulazione accademica · Ultima generazione: <span id="data-generazione">dati locali</span><p>Non costituisce una rappresentazione delle rotte commerciali dell'azienda.</p></div></footer>
+</body>
+</html>

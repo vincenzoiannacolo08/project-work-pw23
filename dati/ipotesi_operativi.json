@@ -1,0 +1,9 @@
+{
+  "quantita_kg": {"C1": 80, "C2": 120, "C3": 100, "C4": 140, "C5": 90},
+  "veicolo_grande": {"capacita_kg": 600, "noleggio_euro_giorno": 85, "costo_euro_km": 0.45},
+  "veicolo_piccolo": {"capacita_kg": 300, "noleggio_euro_giorno": 45, "costo_euro_km": 0.28},
+  "costo_autista_euro_ora": 15,
+  "minuti_carico_iniziale_per_veicolo": 15,
+  "minuti_scarico_per_cliente": 10,
+  "nota": "Tutti i valori operativi ed economici in questo file sono ipotesi didattiche, NON dati dell'azienda reale. I veicoli sono ipotizzati idonei al trasporto refrigerato; tariffe non verificate sul mercato."
+}

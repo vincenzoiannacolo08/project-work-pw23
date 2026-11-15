@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PW 23 Pegaso: pianificazione di percorsi di consegna agroalimentare e confronto economico fra uno e due veicoli.">
+  <title>PW23 · Analisi dei percorsi agroalimentari</title>
+  <link rel="stylesheet" href="style.css">
+  <script id="dati-pw23" type="application/json">__PW23_DATI_JSON__</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner"><div class="brand"><span class="brand-mark">PW<span>23</span></span> <span>Project Work · Informatica L-31</span></div><a href="#metodo" class="toplink">Metodo e limiti</a></div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">Università Pegaso · Caso di studio didattico</p>
+      <h1>Pianificazione delle consegne <span>agroalimentari</span></h1>
+      <p class="lede">Confronto tra un veicolo di grande capacità e due veicoli più piccoli mediante enumerazione completa dei percorsi e analisi dei costi.</p>
+      <div class="notice" role="note"><strong>Analisi preliminare.</strong> I clienti, le consegne e i prezzi sono simulati; quattro punti geografici richiedono ancora una verifica della posizione esatta.</div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="panoramica">
+      <div class="section-title"><p class="eyebrow">01 / Panoramica</p><h2 id="panoramica">Risultati dei due scenari</h2><p>Ogni mezzo parte dal deposito e vi ritorna dopo le consegne.</p></div>
+      <div class="kpis" id="kpi"><div class="kpi"><span>Caricamento risultati…</span></div></div>
+      <div class="comparison" id="confronto"></div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="contesto">
+      <div class="section-title"><p class="eyebrow">02 / Contesto</p><h2 id="contesto">L'impresa e le consegne ipotizzate</h2></div>
+      <div class="two-col">
+        <article class="panel"><h3>Aziende Agricole De Divitiis</h3><p>L'impresa agroalimentare reale selezionata è situata a Pontecagnano Faiano (SA). Produce ortaggi a foglia come rucola, spinacino e lattughino. La simulazione immagina una giornata di consegne di prodotti freschi a cinque clienti.</p><p class="small">Sede dichiarata: Via Lago Caldonazzo 13. Questo indirizzo è usato come deposito <em>ipotetico</em>, non come prova di un deposito operativo reale.</p><p class="small">Fonte: <a href="https://www.aziendeagricolededivitiis.com/" target="_blank" rel="noopener noreferrer">sito ufficiale aziendale</a>.</p></article>
+        <article class="panel"><h3>Ipotesi operative</h3><div id="ipotesi" class="definition-list"></div><p class="footnote">Valori scelti per l'esercitazione, non dichiarazioni su costi, clienti o veicoli dell'azienda reale.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="percorsi">
+      <div class="section-title"><p class="eyebrow">03 / Percorsi</p><h2 id="percorsi">Grafi delle soluzioni ottime per distanza</h2><p>Gli archi collegano in ordine i punti di visita. <strong>Il disegno è schematico e non riproduce la geometria delle strade.</strong></p></div>
+      <div class="route-grid">
+        <article class="panel"><div class="route-head"><h3>Scenario A · Un veicolo</h3><span class="chip">Capacità 600 kg</span></div><div id="grafo-uno" class="route-image"></div><p id="itinerario-uno" class="route-text"></p></article>
+        <article class="panel"><div class="route-head"><h3>Scenario B · Due veicoli</h3><span class="chip">300 kg ciascuno</span></div><div id="grafo-due" class="route-image"></div><div id="itinerario-due" class="route-text"></div></article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="economia">
+      <div class="section-title"><p class="eyebrow">04 / Analisi economica</p><h2 id="economia">Quando conviene un veicolo o due?</h2><p>Variamo il solo prezzo giornaliero del noleggio del veicolo grande, mantenendo invariati gli altri parametri.</p></div>
+      <div class="panel slider-panel">
+        <div class="range-head"><label for="noleggio">Noleggio giornaliero veicolo grande</label><output id="valore-noleggio" for="noleggio">85 €</output></div>
+        <input type="range" id="noleggio" min="50" max="130" step="1" value="85">
+        <div class="range-labels"><span>50 €</span><span>130 €</span></div>
+        <div id="risultato-sensibilita" class="sensitivity-result" aria-live="polite"></div>
+        <div id="grafico-costi" class="plot" role="img" aria-label="Grafico di confronto dei costi al variare del noleggio"></div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="matrici">
+      <div class="section-title"><p class="eyebrow">05 / Dati</p><h2 id="matrici">Matrice stradale e punti geografici</h2><p>Le distanze sono direzionali: il percorso A→B può essere diverso da B→A.</p></div>
+      <div class="panel table-panel"><h3>Distanze tra i punti (km)</h3><div id="matrice-km" class="table-scroll"></div></div>
+      <div class="panel table-panel"><h3>Tempi automobilistici stimati (minuti)</h3><div id="matrice-tempi" class="table-scroll"></div></div>
+      <div class="panel table-panel"><h3>Punti geografici utilizzati</h3><div id="tabella-punti" class="table-scroll"></div></div>
+    </section>
+
+    <section class="wrap section" id="metodo" aria-labelledby="metodo-titolo">
+      <div class="section-title"><p class="eyebrow">06 / Trasparenza metodologica</p><h2 id="metodo-titolo">Metodo, fonti e limiti</h2></div>
+      <div class="two-col">
+        <article class="panel"><h3>Metodo di calcolo</h3><p>Il programma Python enumera tutte le 5! = 120 permutazioni dei clienti per il veicolo unico. Con due veicoli enumera le partizioni ammissibili, evitando di duplicare lo scambio tra veicoli identici, e considera le permutazioni dei rispettivi giri. I risultati mostrati minimizzano la somma delle distanze della matrice OSRM.</p><p>Il confronto economico considera noleggio, chilometri, lavoro degli autisti, carico e scarico. Il tempo dei due mezzi è la <strong>somma delle durate di guida</strong>, non il tempo di completamento parallelo.</p></article>
+        <article class="panel"><h3>Limiti e verifiche necessarie</h3><p>Le distanze sono ottenute dai percorsi automobilistici del motore OSRM con punti geocodificati tramite OpenStreetMap/Nominatim. OSRM può scegliere il percorso stimato più rapido anziché quello più breve in km.</p><p>Le coordinate di D, C2, C3 e C4 sono state individuate a livello di strada o piazza: occorre confermare il punto di accesso prima di considerare definitive le distanze. Le tariffe e quantità sono ipotesi illustrative da motivare nella relazione.</p><p class="small">La procedura è riproducibile tramite gli script Python e i CSV archiviati nella repository del Project Work.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><strong>PW 23</strong> · Simulazione accademica · Ultima generazione: <span id="data-generazione">dati locali</span><p>Non costituisce una rappresentazione delle rotte commerciali dell'azienda.</p></div></footer>
+</body>
+</html>
