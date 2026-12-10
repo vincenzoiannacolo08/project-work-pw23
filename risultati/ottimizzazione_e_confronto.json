@@ -1,5 +1,5 @@
 {
-  "stato": "PRELIMINARE — 4 coordinate geocodificate a livello di via/piazza da verificare",
+  "stato": "CASO DI STUDIO COMPLETATO — quattro nodi (D, C2, C3, C4) localizzati a livello di strada/piazza; precisione dichiarata",
   "metodo": "Enumerazione completa delle 120 permutazioni (un veicolo), delle bipartizioni e permutazioni (due veicoli)",
   "nota": "Matrici OSRM: lunghezza e tempo stimati degli itinerari automobilistici scelti dal servizio; non garanzia del tragitto piu corto in km",
   "quantita_kg": {
