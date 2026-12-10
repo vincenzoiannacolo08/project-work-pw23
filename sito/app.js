@@ -25,7 +25,7 @@
     ['Scenario B · Due veicoli',opt.due.costo_euro,opt.due.distanza_complessiva_km,opt.due.tempo_guida_somma_min,'due']
   ].map(([label,costo,dist,tempo,id])=>{
     const n=el('article',undefined,'scenario'+(opt.confronto.piu_economico===id?' winner':''));
-    n.append(el('h3',label),el('strong',euro(costo)),el('p',`${km(dist)} · ${dec(tempo,2)} min di guida cumulati`));
+    n.append(el('h3',label),el('strong',euro(costo)),el('p',`${km(dist)} · ${dec(tempo,2)} min di guida${id==='due'?' cumulati':''}`));
     return n;
   }));
 
@@ -145,5 +145,5 @@
   $('noleggio').value=cfg.veicolo_grande.noleggio_euro_giorno;
   $('noleggio').addEventListener('input',update);
   update();
-  txt('data-generazione','13 novembre 2026 · ricostruzione con dati locali');
+  txt('data-generazione','13 novembre 2026 · dati OSRM archiviati');
 })();
