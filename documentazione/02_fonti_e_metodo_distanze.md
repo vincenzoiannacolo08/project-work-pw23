@@ -21,12 +21,12 @@ Riscontro dei comuni confinanti: https://www.tuttitalia.it/campania/25-pontecagn
 
 **Chiarimento sull'interpretazione:** le cinque sedi municipali rappresentano soltanto punti stradali reali per una simulazione, **non** clienti commerciali reali dell'azienda. L'indirizzo D è la sede aziendale dichiarata; il suo uso come deposito di partenza è un'**ipotesi**.
 
-## Come otteniamo le distanze effettive
+## Procedura utilizzata per le distanze stradali
 
-1. Con Nominatim di OpenStreetMap convertiamo gli indirizzi in coordinate geografiche, memorizzando il risultato, la query e l'indicazione di precisione.
-2. Con il servizio OSRM Table (profilo auto) chiediamo **in un'unica richiesta** distanze in metri e tempi in secondi di tutti i 30 tragitti direzionali tra punti distinti.
-3. Salviamo le matrici in chilometri e minuti, con i metadati della richiesta, la data di calcolo e le coordinate che consentono di riprodurla.
-4. Confrontiamo gli indirizzi e le localizzazioni via Google Maps o OpenStreetMap; finché non è completata la verifica, i numeri sono **provvisori**.
+1. Gli indirizzi sono stati convertiti in coordinate con Nominatim di OpenStreetMap, memorizzando risultato, query e precisione della geocodifica.
+2. Il servizio OSRM Table (profilo auto) ha fornito distanze e tempi dei 30 tragitti direzionali tra punti distinti, utilizzando le coordinate disponibili.
+3. Le matrici sono state salvate in chilometri e minuti, con coordinate, data di rilevazione e file di provenienza utili a ricostruire il metodo.
+4. Sono stati registrati i livelli di precisione: per D, C2, C3 e C4 la localizzazione è a livello di strada o piazza; non si assume di aver identificato l’accesso esatto al civico.
 
 OSRM Table: https://project-osrm.org/docs/v26.5.0/http (cercare "Table service"). La documentazione precisa che le distanze sono quelle dei **percorsi più rapidi**, non quelle dei **percorsi più corti**.
 
@@ -40,10 +40,10 @@ Attribuzione obbligatoria: **© OpenStreetMap contributors, dati ODbL 1.0**. htt
 
 ## Stato del dato
 
-- Indirizzi dei sei punti: **VERIFICATI nelle fonti elencate**.
-- Coordinate esatte associate ai civici: **DA GEOCODIFICARE E VERIFICARE**.
-- Distanze stradali tra tutti i sei punti: **DA CALCOLARE E VERIFICARE**.
-- Tempi automobilistici: **DA CALCOLARE**, saranno stime senza traffico live.
-- Quantità, prezzi, veicoli: **DA DEFINIRE COME IPOTESI ECONOMICHE DOCUMENTATE**.
+- Indirizzi dei sei punti: **riferimenti pubblici documentati nelle fonti elencate**.
+- Coordinate: **geocodificate e archiviate**; C1 e C5 risultano a livello di civico, D, C2, C3 e C4 a livello di via/piazza.
+- Distanze tra le sei posizioni: **matrice OSRM completa**; valori riferiti ai punti geocodificati, non ad accessi certificati.
+- Tempi automobilistici: **matrice OSRM completa**, con stime senza traffico in tempo reale.
+- Quantità, prezzi e capacità: **definiti come ipotesi didattiche** in `dati/ipotesi_operativi.json`.
 
-Non inserire valori stimati o misure in linea d'aria nella matrice dei dati reali.
+La matrice utilizza lunghezze di itinerari automobilistici restituite da OSRM, non distanze in linea d’aria. OSRM restituisce le distanze delle rotte più rapide secondo il suo modello, non necessariamente i percorsi chilometricamente più brevi.
