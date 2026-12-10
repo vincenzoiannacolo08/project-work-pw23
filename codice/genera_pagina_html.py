@@ -48,7 +48,7 @@ def main():
     }
     template = SITO / 'template.html'
     if not template.is_file():
-        raise SystemExit('ERRORE: manca sito/template.html. Verifica di aver copiato tutta la Fase 4.')
+        raise SystemExit('ERRORE: manca sito/template.html. Verifica che il repository sia completo.')
     contenuto = template.read_text(encoding='utf-8')
     segnaposto = '__PW23_DATI_JSON__'
     if contenuto.count(segnaposto) != 1:
