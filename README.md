@@ -34,6 +34,10 @@ Per **ricalcolare da zero** le matrici stradali (richiede accesso Internet a Nom
 - `risultati/sensibilita_noleggio_grande.csv`: variazione del canone di noleggio del veicolo grande.
 - `sito/index.html`: pagina interattiva con tabelle, grafi schematici e grafico dei costi.
 
+## Verifiche di riproducibilità
+
+Il codice usa soltanto la libreria standard di Python. Il ricalcolo con i dati archiviati produce gli stessi itinerari, i vincoli di carico ammissibili e gli importi riportati qui. La pagina HTML è generata da `sito/template.html` insieme ai risultati JSON e alle matrici: modifiche ai dati richiedono la rigenerazione dei file di output. La precisione geografica dei nodi è dichiarata e non equivale a verifica sul campo.
+
 ## Risultati di riferimento
 
 | Scenario | Km totali | Min guida cumulati | Costo didattico |
