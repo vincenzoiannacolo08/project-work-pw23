@@ -166,7 +166,7 @@ def main():
     warnings = []
     for p, g in zip(punti, geo):
         if g["qualita"] != "numero_civico_trovato":
-            warnings.append(f'{p["id"]}: coordinate da verificare sull\'indirizzo ufficiale, geocodifica individuata: {g["display_name"]}')
+            warnings.append(f'{p["id"]}: geocodifica a livello di via/piazza, non accesso civico certificato, geocodifica individuata: {g["display_name"]}')
     for i, w in enumerate(risposta.get("sources", [])):
         if w and (w.get("distance") or 0) > 200:
             warnings.append(f'{CODES[i]}: punto stradale OSRM a {w["distance"]:.1f} m dal punto geografico.')
