@@ -109,7 +109,7 @@ def main():
                         'costo_due_veicoli_euro':round(costo2,2),
                         'scenario_piu_economico':'uno' if val<costo2 else ('due' if val>costo2 else 'pari')})
     output={
-        'stato':'PRELIMINARE — 4 coordinate geocodificate a livello di via/piazza da verificare',
+        'stato':'CASO DI STUDIO COMPLETATO — quattro nodi (D, C2, C3, C4) localizzati a livello di strada/piazza; precisione dichiarata',
         'metodo':'Enumerazione completa delle 120 permutazioni (un veicolo), delle bipartizioni e permutazioni (due veicoli)',
         'nota':'Matrici OSRM: lunghezza e tempo stimati degli itinerari automobilistici scelti dal servizio; non garanzia del tragitto piu corto in km',
         'quantita_kg':q,'totale_kg':tot,
@@ -135,7 +135,7 @@ def main():
     with (RISULTATI/'sensibilita_noleggio_grande.csv').open('w',encoding='utf-8-sig',newline='') as f:
         campi=list(analisi[0])
         writer=csv.DictWriter(f,fieldnames=campi,delimiter=';');writer.writeheader();writer.writerows(analisi)
-    print('=== PW23: OTTIMIZZAZIONE E CONFRONTO ECONOMICO PRELIMINARE ===')
+    print('=== PW23: OTTIMIZZAZIONE E CONFRONTO ECONOMICO ===')
     print('UN VEICOLO :', ' -> '.join(['D',*p1,'D']), f'| {k1:.3f} km | {t1:.2f} min | {costo1:.2f} EUR')
     print('DUE VEICOLI:')
     for p,car in zip(s2['percorsi'],s2['carichi_kg']):
@@ -144,7 +144,7 @@ def main():
     print(f'Scenario piu economico: {output["confronto"]["piu_economico"]} | differenza {abs(costo1-costo2):.2f} EUR')
     print(f'Noleggio veicolo grande al pareggio: {soglia_noleggio_grande:.2f} EUR/giorno')
     print('CREATI: risultati/ottimizzazione_e_confronto.json e risultati/sensibilita_noleggio_grande.csv')
-    print('ATTENZIONE: le coordinate sono ancora da verificare prima della relazione finale.')
+    print('NOTA METODOLOGICA: D, C2, C3 e C4 sono localizzati a livello di via/piazza; non sono accessi civici certificati.')
 
 if __name__=='__main__':
     main()
