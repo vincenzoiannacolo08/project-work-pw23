@@ -102,7 +102,7 @@
   data.punti.forEach(p=>{
     const row=el('tr');
     [p.id,p.nome,Number(p.latitudine).toFixed(6),Number(p.longitudine).toFixed(6)].forEach(v=>row.append(el('td',v)));
-    row.append(el('td',p.qualita==='numero_civico_trovato'?'Civico riconosciuto':'Da verificare',p.qualita==='numero_civico_trovato'?'ok':'warn'));
+    row.append(el('td',p.qualita==='numero_civico_trovato'?'Civico riconosciuto':'Via/piazza, non civico',p.qualita==='numero_civico_trovato'?'ok':'warn'));
     tbody.append(row);
   });ptTable.append(tbody);$('tabella-punti').append(ptTable);
 
