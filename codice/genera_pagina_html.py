@@ -62,7 +62,7 @@ def main():
     print('Creato:', destinazione.relative_to(BASE))
     print('Contenuti: contesto aziendale, dati e matrici, grafi schematici, costi e analisi di sensibilita.')
     print('Apri sito/index.html in Chrome o Edge: non serve Internet per visualizzare la pagina.')
-    print('ATTENZIONE: risultati preliminari; 4 coordinate da verificare e costi didattici ipotizzati.')
+    print('NOTA METODOLOGICA: 4 coordinate al livello via/piazza; distanze OSRM e costi didattici dichiarati.')
 
 if __name__ == '__main__':
     main()
