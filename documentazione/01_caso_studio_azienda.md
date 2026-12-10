@@ -47,7 +47,7 @@ L'applicazione dovrà confrontare due configurazioni: un solo veicolo capace di 
 2. Aziende Agricole De Divitiis — contatti e sede: https://www.aziendeagricolededivitiis.com/contacts
 3. Aziende Agricole De Divitiis — coltivazioni: https://www.aziendeagricolededivitiis.com/our-crops
 4. Comune di Pontecagnano Faiano — Piano di emergenza comunale, relazioni e comuni confinanti: https://pontecagnanofaiano.servizigis.it/Resources/Documenti/PIANO%20PEMERGENZA%20COMUNALE%20-%20PEC/Relazioni.pdf
-5. Traccia ufficiale PW 23 e template Project Work Pegaso, documenti consegnati dallo studente (da mantenere nella cartella `documentazione`).
+5. Traccia ufficiale PW 23 e template Project Work Pegaso.
 
 ## Nota metodologica
 
